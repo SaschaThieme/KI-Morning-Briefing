@@ -14,6 +14,13 @@ Sprachausgabe und Textaufbereitung sind aus "Newsletter-Studio" (Version 7) übe
 """
 import argparse, asyncio, datetime, json, os, re, time
 
+# Hinter einem TLS-Proxy (z. B. Claude-Cloud-Umgebung) dessen Zertifikate verwenden,
+# denn edge-tts vertraut sonst nur der eingebauten certifi-Liste.
+_ca = os.environ.get("SSL_CERT_FILE") or os.environ.get("REQUESTS_CA_BUNDLE")
+if _ca and os.path.isfile(_ca):
+    import certifi
+    certifi.where = lambda: _ca
+
 import edge_tts
 
 VOICE = os.environ.get("NEWSLETTER_VOICE", "de-DE-SeraphinaMultilingualNeural")
