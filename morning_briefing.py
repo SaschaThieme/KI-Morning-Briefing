@@ -4,7 +4,7 @@ KI-Morning-Briefing -> MP3 -> privater Podcast-Feed (GitHub Pages, z. B. für Ap
 
 Nutzung:
   python3 morning_briefing.py manuskript.txt                       # nur MP3 erzeugen
-  python3 morning_briefing.py manuskript.txt --site ../site        # MP3 + in den Feed aufnehmen
+  python3 morning_briefing.py hoer.txt --lesefassung lese.md --site ../site   # MP3 + Feed (Shownotes = Lesefassung)
 
 Optionale Umgebungsvariablen:
   NEWSLETTER_VOICE     Standard: de-DE-SeraphinaMultilingualNeural
@@ -206,6 +206,10 @@ def md_to_html(text):
     out, in_list = [], False
     for line in text.split("\n"):
         l = line.strip()
+        if l.startswith("|"):                       # Tabellenzeile -> "a · b · c"
+            if re.fullmatch(r"\|?[\s:|-]+\|?", l):
+                continue                              # Trennzeile |---|---|
+            l = " · ".join(c.strip() for c in l.strip("|").split("|"))
         m_h = re.match(r"#{1,6}\s+(.*)", l)
         m_li = re.match(r"[-*•–]\s+(.*)", l)
         if m_li:
@@ -257,7 +261,8 @@ def add_to_feed(site, mp3_path, title, summary, manuscript, keep=30):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("manuskript")
+    p.add_argument("manuskript", help="Hörfassung (wird vorgelesen)")
+    p.add_argument("--lesefassung", help="Lesefassung mit Quellen (für die Shownotes)")
     p.add_argument("--site", help="Ordner des Feeds (gh-pages-Checkout). Ohne: nur MP3.")
     p.add_argument("--out", default="ausgabe")
     p.add_argument("--titel", help="Folgentitel (Standard: 'KI-Morning-Briefing – <Datum>')")
@@ -272,7 +277,9 @@ def main():
     base = os.path.join(a.out, f"Newsletter-{heute.isoformat()}")
 
     original = open(a.manuskript, encoding="utf-8").read().strip()
+    lesefassung = open(a.lesefassung, encoding="utf-8").read().strip() if a.lesefassung else original
     open(base + ".txt", "w", encoding="utf-8").write(original + "\n")
+    open(base + "-lesefassung.md", "w", encoding="utf-8").write(lesefassung + "\n")
 
     if a.mp3:
         import shutil
@@ -287,7 +294,7 @@ def main():
 
     if a.site:
         summary = a.zusammenfassung or f"Dein KI-Morning-Briefing vom {datum}."
-        n = add_to_feed(a.site, base + ".mp3", title, summary, original)
+        n = add_to_feed(a.site, base + ".mp3", title, summary, lesefassung)
         print(f"Feed aktualisiert: {n} Folge(n) – {title}")
 
 
