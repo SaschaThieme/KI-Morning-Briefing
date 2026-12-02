@@ -8,7 +8,7 @@ Nutzung:
 
 Optionale Umgebungsvariablen:
   NEWSLETTER_VOICE     Standard: de-DE-SeraphinaMultilingualNeural
-  NEWSLETTER_RATE      z. B. "+10%", Standard: "+5%"
+  NEWSLETTER_RATE      z. B. "+10%", Standard: "+7%"
 
 Sprachausgabe und Textaufbereitung sind aus "Newsletter-Studio" (Version 7) übernommen.
 """
@@ -24,7 +24,7 @@ if _ca and os.path.isfile(_ca):
 import edge_tts
 
 VOICE = os.environ.get("NEWSLETTER_VOICE", "de-DE-SeraphinaMultilingualNeural")
-RATE = os.environ.get("NEWSLETTER_RATE", "+5%")
+RATE = os.environ.get("NEWSLETTER_RATE", "+7%")
 
 WOCHENTAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
