@@ -1,0 +1,49 @@
+Guten Morgen und frohe Weihnachten. Hier ist dein KI Morning Briefing für Freitag, den 25. Dezember.
+
+Auch über die Feiertage war einiges los. Die drei wichtigsten Themen heute: KI-Agenten machen Cyberangriffe billig und massenhaft, ein niederländisches Gericht stoppt den Verkauf von Metas KI-Brillen, und Sam Altman fordert eine eigene Behörde für Spitzen-KI.
+
+Hohe Priorität: die Cyberangriffe. Microsoft hat am Mittwoch ausgewertet, was auf Hunderten offen erreichbarer Server von Angreifern lag. Dort fanden sich komplette Protokolle von sogenannten agentischen Angriffs-Frameworks. Das sind Systeme, in denen ein KI-Agent mehrere andere Agenten steuert. In einem Fall hat ein solcher Koordinator mit vierzehn Hilfsagenten knapp fünf Tage lang fünfundzwanzig Finanzinstitute angegriffen. Die geschätzten Kosten für die Rechenleistung: rund dreißig Dollar. Aus einer einzigen Datenbank wurden laut Protokoll rund neunzehn Millionen Datensätze in neun Minuten abgezogen.
+
+Das passt zu weiteren Meldungen. Cloudflare berichtet, dass die Hilferufe bei seinem Notfallteam seit Anfang Dezember um dreitausend Prozent gestiegen sind. Und der Softwareanbieter Ivanti hat am vergangenen Montag eine Cloud-Plattform vom Netz genommen, nach einem Angriff, bei dem laut Unternehmen KI-Werkzeuge im Spiel waren.
+
+Warum das wichtig ist: Angriffe, für die früher ein Team Wochen gebraucht hat, kosten heute so viel wie ein Mittagessen. Meine Einordnung: Damit werden auch kleine Büros zum lohnenden Ziel, denn Angreifer müssen nicht mehr auswählen. Laut Cloudflare zielen sie gezielt auf Test- und Nebensysteme, die oft schlechter geschützt sind als die Hauptsysteme.
+
+Zum Beobachten: das Urteil aus Amsterdam. Ein Eilrichter hat am Donnerstag den Verkauf von Metas Smart Glasses in den Niederlanden mit sofortiger Wirkung untersagt. Laut Berichten von The Verge und BNO News begründet das Gericht das mit der Datenschutz-Grundverordnung. Meta schütze Menschen in der Umgebung nicht ausreichend, deren Bilder die Brille aufnimmt. Verboten ist auch, Aufnahmen niederländischer Bürger zu verarbeiten, ausdrücklich auch für das Training von KI. Meta muss bis zum 18. Januar umsetzen, sonst drohen hunderttausend Euro pro Tag. Meta will in Berufung gehen.
+
+Warum das wichtig ist: Zum ersten Mal stoppt ein Gericht in der EU ein KI-Gerät wegen der Daten von Unbeteiligten. Das Urteil ist vorläufig und gilt nur in den Niederlanden. Die Argumentation lässt sich aber auf andere EU-Länder übertragen. Wer überlegt, Kamera-Brillen bei Bestandsaufnahmen oder auf Baustellen einzusetzen, sollte das im Blick haben.
+
+Ebenfalls zum Beobachten: Sam Altman, Chef von OpenAI, hat am Mittwoch eine neue US-Bundesbehörde für fortgeschrittene KI vorgeschlagen. Sie soll nur die wenigen Entwickler der stärksten Systeme beaufsichtigen, gemeinsame Sicherheitsstandards setzen und später sogar Obergrenzen für die Leistungsfähigkeit von Modellen festlegen können. Bestätigt ist nur der Vorschlag, ein Gesetzentwurf existiert nicht. Meine Einordnung: Nach den Agenten-Zwischenfällen der letzten Woche suchen die Labore selbst nach staatlicher Rückendeckung. Spekulativ, aber naheliegend: Eine Regel, die nur die Größten trifft, könnte deren Marktstellung auch festigen.
+
+Drei schwache Signale. Erstens: OpenAI meldet, dass Coding-Agenten inzwischen fast die Hälfte interner Forschungsaufgaben von zwei bis vier Stunden Dauer allein erledigen. Im März war es knapp ein Viertel. Zweitens: SoftBank hat laut Bloomberg einen Börsengang pausiert, der ein riesiges Rechenzentrumsprojekt in Ohio finanzieren sollte. Die Finanzierung der KI-Infrastruktur zeigt erste Risse. Und drittens: In einem Test blockierte etwa jede fünfte Website einen KI-Agenten. Das offene Web beginnt, sich gegen Agenten abzuschotten.
+
+Der Blick auf die nächsten sechs bis vierundzwanzig Monate. Bestätigt ist: Dieselben Agenten, die Arbeit beschleunigen, machen Angriffe drastisch billiger. Plausibel ist: IT-Sicherheit wird für kleine und mittlere Büros von einer Kostenfrage zu einer Existenzfrage, und Versicherer werden Nachweise verlangen. Spekulation: Die USA regulieren eher wenige große Labore, die EU eher Geräte und Datenverarbeitung im Alltag. Achten solltest du in den nächsten Tagen darauf, ob Präsident Trump das Chip-Exportgesetz unterschreibt, und auf Metas Berufung in Amsterdam.
+
+Weiter mit den großen Plattformen.
+
+OpenAI hat am Mittwoch die Modelle GPT fünf Punkt sechs Sol und Terra in ChatGPT und Codex abgeschaltet. Die Programmierschnittstelle ist nicht betroffen. Neu ist dafür die Erzeugung von Tönen und Geräuschen per Texteingabe, für alle bezahlten Tarife. Wer Abläufe auf ein bestimmtes Modell abgestimmt hat, sollte prüfen, ob sie noch funktionieren.
+
+Außerdem testet OpenAI sein internes Modell EIM eins wieder, das nach dem Sicherheitszwischenfall pausiert war, jetzt unter strengeren Bedingungen.
+
+Microsoft bringt seit Dienstag Claude Opus fünf Punkt sechs und Sonnet fünf Punkt sechs in Copilot sowie in Word, Excel und PowerPoint. Für Opus müssen manche Organisationen einer Datenaufbewahrung zustimmen. Vor dem Einschalten lohnt also ein Blick in die Datenschutz-Einstellungen.
+
+Bei Anthropic beschreibt ein Bericht von TechCrunch, wie im Unternehmen Zehntausende Agenten arbeiten und die Menschen kaum noch hinterherkommen. Gleichzeitig wächst die Kritik an den neuen Sperren: Hunderte Wissenschaftler fordern in einem offenen Brief Zugang für Sicherheitsforschung, weil Claude viele Mathematik- und Kryptografie-Aufgaben ablehnt.
+
+Und aus China: Der Anbieter Z punkt ai hat sein großes Modell GLM fünf Punkt vier offen veröffentlicht. Laut Daten der Plattform OpenRouter entfallen inzwischen fast zwei Drittel der dort verarbeiteten Token auf chinesische Modelle. Günstige, lokal betreibbare Alternativen werden damit ernsthafter.
+
+Jetzt zum Thema KI und Architektur.
+
+Das Start-up World Labs zeigt mit Martel ein Forschungsmodell, das aus einem einzigen Foto eine begehbare 3D-Umgebung erzeugt, etwa einen Block von zehn Metern in rund einer Minute. Das Ergebnis lässt sich als Netzmodell mit Materialien exportieren und in gängigen 3D-Programmen weiterbearbeiten. Interessant ist das für Entwurf, Visualisierung und Wettbewerbe, zum Beispiel, um aus einem Bestandsfoto schnell eine Umgebung für erste Massenstudien zu bauen. Reifegrad: experimentell, einen öffentlichen Zugang gibt es noch nicht.
+
+Mit Blick auf die BAU im Januar in München: Nemetschek hat bereits vor einer Woche neue Max-Versionen von Archicad, Allplan und Bluebeam angekündigt. Archicad bekommt einen KI-Assistenten, der selbstständig Arbeitsschritte ausführt, dazu KI-Visualisierung. Bluebeam soll Pläne automatisch prüfen und vergleichen. Reifegrad: testen, sobald es verfügbar ist.
+
+Weiter mit Recht und Gesellschaft.
+
+Das Urteil zu Metas Brillen hast du schon gehört. Beim US-Chip-Exportgesetz gibt es Bewegung: Nach einem zögerlichen „mal sehen“ am Dienstag soll Präsident Trump laut NBC nun erklärt haben, dass er unterschreibt, obwohl er einen großen Handelskrieg befürchtet. Unterzeichnet ist es noch nicht.
+
+New York hat ein Gesetz unterzeichnet, das ein Moratorium für sehr große Rechenzentren verlängert und deren Steuervorteile streicht. In einem Urheberrechtsprozess gegen Meta zeigen entsperrte Gerichtsakten, dass Mitarbeiter wussten, dass Metas KI Verlagen Besucher entziehen kann. Und in Kalifornien streiken Tausende Pflegekräfte zwei Tage lang gegen den Einsatz von KI in Kliniken.
+
+Aus Brüssel und Berlin gibt es in den letzten vierundzwanzig Stunden nichts Neues.
+
+Zum Schluss die Beobachtung des Tages. Viele Meldungen haben heute einen gemeinsamen Kern: Agenten werden billig, schnell und selbstständig, für Nutzer genauso wie für Angreifer. Gleichzeitig greifen Gerichte, Gesetzgeber und die Labore selbst nach Bremsen. Kontrolle und Absicherung werden damit zum eigentlichen Engpass, nicht die Leistung der Modelle. Die Frage für dein Büro lautet: Wissen wir, welche Agenten bei uns mit welchen Rechten auf welche Daten zugreifen, und wie schützen wir uns gegen Agenten von außen?
+
+Alle Quellen und Links findest du in den Shownotes und in der Mail. Schöne Feiertage und einen guten Tag.
