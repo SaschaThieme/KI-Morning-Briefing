@@ -1,0 +1,65 @@
+Guten Morgen. Hier ist dein KI Morning Briefing für Dienstag, den 29. Dezember 2026.
+
+Zwischen den Feiertagen bleibt es ruhig. Drei Themen tragen den Tag: das Vertrauen in Desktop-KI, ein mathematischer Großanspruch von OpenAI und das neue Chip-Exportgesetz der USA.
+
+Zuerst die drei wichtigsten Entwicklungen.
+
+Hohe Priorität: Anthropic hat eine versteckte Geräteprüfung aus Claude Desktop entfernt. Externe Entwickler hatten in der App ein verschlüsselt ausgeliefertes Modul mit dem Namen Umber Finch gefunden. Laut ihrer Analyse konnte es rund 150 Systemabfragen ausführen. Dazu gehörten die Geräte-Kennung von Windows, Schlüssel des Sicherheitschips, der Status des Virenschutzes, Benutzernamen und offene Netzwerk-Ports. Außerdem zählte es fünf Sekunden lang Tastendrücke und Mausbewegungen, allerdings nicht, welche Tasten gedrückt wurden. Chat-Inhalte wurden laut der Analyse nicht abgefragt. Eine Möglichkeit, das abzuschalten, gab es nicht.
+
+Ein Mitarbeiter von Anthropic hat am Sonntag auf der Plattform X bestätigt: Es war ein Test bei einigen Konten, um Account-Farmen und Weiterverkäufer zu erkennen. Seit Montag sind neue Versionen der App ohne das Modul verfügbar. Eine offizielle Stellungnahme fehlt bisher. Offen ist, wie viele Konten betroffen waren, wie lange die Daten gespeichert werden und ob Konten gesperrt wurden.
+
+Warum ist das wichtig? Für Büros, die Claude Desktop auf Arbeitsrechnern nutzen, ist das eine Frage von Datenschutz und IT-Sicherheit. Desktop-Apps mit Agenten-Funktionen bekommen weitreichende Rechte. Eine ungefragte Geräteerfassung beschädigt genau das Vertrauen, auf dem diese Rechte beruhen. Mein Rat: die installierte Version prüfen und auf die Stellungnahme von Anthropic achten.
+
+Zum Beobachten: OpenAI beansprucht den vollständigen Beweis der Vermutung von Birch und Swinnerton-Dyer. Das ist eines der sieben Millennium-Probleme der Mathematik. Vor gut einer Woche hatte OpenAI bereits einen Teil davon für sich reklamiert. Jetzt soll auch die vollständige Formel bewiesen sein, sogar in einer allgemeineren Form. Die Arbeiten umfassen acht Manuskripte mit rund zweieinhalbtausend Seiten und etwa zweieinhalb Millionen Zeilen formalen Beweiscode.
+
+Ein Mathematiker am MIT prüft diesen Code unabhängig. Nach seinem Stand vom Sonntag waren siebzig von achtundachtzig Prüfungen bestanden, keine abgelehnt. Die zwei aufwendigsten liefen noch. Er betont selbst: Seine Prüfung zeigt nur, dass der Code die formalen Aussagen beweist. Ob diese Aussagen genau der mathematischen Vermutung entsprechen, ist eine andere Frage. Ein Gutachten durch Fachkollegen gibt es noch nicht.
+
+Die Einordnung: Wenn sich das hält, wird KI vom Werkzeug zum eigenständigen Forscher. Der Engpass ist dann nicht mehr das Finden von Beweisen, sondern ihr Prüfen durch Menschen.
+
+Ebenfalls zum Beobachten: Das neue Chip-Exportgesetz der USA tritt ohne Unterschrift des Präsidenten in Kraft. Donald Trump sagte am Sonntag, er werde das einstimmig beschlossene Gesetz nicht unterschreiben, aber auch kein Veto einlegen. Damit gilt es ab dem ersten Januar. Es verbietet den Verkauf von Nvidias Blackwell-Chips nach China, verlangt Nachweise, wo exportierte Chips landen, und erhöht die Strafen. Trump nannte es ein Gesetz, das viele Probleme verursachen könne.
+
+Bestätigt ist: Die Exportkontrolle steht nun im Gesetz und ist nicht mehr Verhandlungsmasse der Regierung. Plausibel ist: Chinesische Anbieter setzen noch stärker auf eigene Chips und effiziente offene Modelle. Für Europa bleibt die Frage, ob Rechenleistung knapper und teurer wird.
+
+Dazu drei frühe Signale.
+
+Erstens: Anthropic und OpenAI stellen gut bezahlte Ansprechpartner für Rechenzentrums-Standorte ein. Sie sollen Fragen zu Strom, Wasser und Land beantworten. Laut einer Auswertung scheiterten in diesem Jahr fast zwei Drittel der gestoppten Rechenzentrumsprojekte in den USA am Widerstand vor Ort. Akzeptanz wird zum Engpass für KI-Rechenleistung.
+
+Zweitens: Laut Reuters haben Angreifer mithilfe von KI die Abrechnungskonten von mehr als fünfzig chinesischen Zahlungsdienstleistern kompromittiert. Nach Singapur ist das der zweite Fall in wenigen Tagen, in dem Behörden reale Schäden auf KI-Werkzeuge zurückführen.
+
+Drittens: Koreanische Händler binden ihre Produkt- und Lagerdaten direkt an KI-Assistenten an. Der Einkauf wandert von Websites in Assistenten. Spannend wäre, ob Hersteller von Bauprodukten ihre Kataloge bald genauso öffnen.
+
+Der Blick auf die nächsten sechs bis vierundzwanzig Monate. Bestätigt ist: KI-Anbieter greifen tiefer in Geräte, Forschung und Infrastruktur ein, und Staaten regeln die Hardware schärfer. Plausibel ist: Vertrauen und Prüfbarkeit werden zum entscheidenden Wettbewerbsfaktor, bei Desktop-Agenten genauso wie bei maschinell erzeugten Beweisen. Plausibel ist auch: Wer KI-Software im Büro einsetzt, wird dokumentieren müssen, was sie auf den Rechnern tut. Spekulation ist: Unabhängige Prüfstellen für Agenten-Software könnten so normal werden wie Virenscanner. Achte in den nächsten Tagen auf eine offizielle Stellungnahme von Anthropic und auf das Ergebnis der letzten Prüfungen zum Beweis von OpenAI.
+
+Weiter mit den großen Plattformen.
+
+Bei Anthropic dreht sich alles um die Vertrauensfrage. In Entwicklerkreisen kursieren schon Prüfwerkzeuge, mit denen man feststellen kann, ob das Modul auf dem eigenen Rechner aktiv war. Dazu kommen Aufrufe, die App zu wechseln. Die Debatte erinnert an versteckten Code, den Anthropic im Juli aus Claude Code entfernt hatte. Unternehmenskunden dürften Transparenz über Telemetrie künftig vertraglich einfordern.
+
+Bei OpenAI steht die Forschung im Vordergrund, nicht ein Produkt. Laut TechCrunch diskutiert OpenAI außerdem, ein Wortratespiel von Perplexity als Maßstab zu nutzen. Damit ließe sich messen, wie schnell KI-gestützte Forschung vorankommt, und sie notfalls bremsen. Fachleute sehen darin noch blinde Flecken.
+
+Von Google, Microsoft, Meta und Perplexity gibt es in den letzten vierundzwanzig Stunden keine relevanten Neuigkeiten.
+
+Noch eine Zahl zum Markt: Laut S&P Global ging in diesem Jahr rund zwei Drittel des Geldes aus Finanzierungsrunden ab einer Milliarde Dollar an KI-Modell- und Softwarefirmen. OpenAI und Anthropic allein stehen für knapp die Hälfte davon. Das Kapital konzentriert sich auf sehr wenige Anbieter.
+
+Jetzt zum Thema KI und Architektur. Hier gibt es heute nichts Neues. Indirekt betrifft das Thema Claude Desktop aber auch Büros, die die App mit Werkzeug-Anbindungen nutzen, etwa der Claude-Anbindung für SketchUp, die Trimble im November vorgestellt hat. Die Werkzeuge sind heute nutzbar. Die IT-Freigabe und die Datenschutzprüfung sollten aber aktuell bleiben.
+
+Weiter mit Recht und Gesellschaft.
+
+In den USA gilt das Exportgesetz ab dem ersten Januar. Betroffen sind Chiphersteller, Cloud-Anbieter und mittelbar alle, die Rechenleistung einkaufen.
+
+Beim Datenschutz ist offen, ob die Geräteerfassung in Claude Desktop mit der DSGVO vereinbar war. Anthropic hat weder Umfang noch Speicherdauer genannt. Datenschutzbeauftragte sollten nachfragen, ob das eigene Konto Teil des Tests war.
+
+In der politischen Debatte fordert Geoffrey Hinton im Gespräch mit dem Sender ABC Zulassungsprüfungen für KI-Produkte, ähnlich wie bei Medikamenten.
+
+Und zur Arbeitswelt zieht TechCrunch Bilanz: Kein Jobverlust auf breiter Front, aber Druck auf Berufseinsteiger in der Softwareentwicklung und mehr Bedarf an IT-Sicherheit. The Verge beschreibt 2026 als das Jahr, in dem KI das Vertrauen in geschriebene Texte erschüttert hat, bis hin zu zurückgezogenen Büchern und umstrittenen Literaturpreisen.
+
+Aus der EU und aus Deutschland gibt es heute keine neuen Beschlüsse.
+
+Noch drei schwache Signale. Erstens: Die unabhängige maschinelle Prüfung wird zum Standard für KI-Beweise. Achte darauf, ob Fachzeitschriften formale Beweise zur Bedingung machen. Zweitens: Die Community baut eigene Prüfwerkzeuge für KI-Desktop-Apps, wenn offizielle Transparenz fehlt. Daraus könnten unabhängige Audits entstehen. Drittens: Lokaler Widerstand gegen Rechenzentren wird zum Kostenfaktor, und diese Debatte dürfte auch Deutschland erreichen.
+
+Zum Schluss die Beobachtung des Tages.
+
+Alle drei Hauptmeldungen drehen sich um Kontrolle. Wer prüft, was eine KI-Software auf dem Rechner tut? Wer prüft, was ein KI-Beweis wirklich zeigt? Und wer kontrolliert, wohin die Chips gehen? Die Fähigkeiten wachsen schneller als die Prüfinstrumente. Die Frage für das eigene Büro lautet deshalb: Welche KI-Werkzeuge laufen bei uns, mit welchen Rechten, und wer schaut regelmäßig nach?
+
+Alle Quellen und Links findest du in den Shownotes und in der Mail.
+
+Einen guten Tag.
