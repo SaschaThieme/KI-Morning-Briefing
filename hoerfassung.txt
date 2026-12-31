@@ -1,0 +1,55 @@
+Guten Morgen. Hier ist dein KI Morning Briefing für Donnerstag, den 31. Dezember, den letzten Tag des Jahres.
+
+Am Jahresende dreht sich fast alles um Sicherheit. Drei Themen tragen den Tag: Anthropic meldet abgewehrte Angriffe und stellt Sicherheit über Tempo. SpaceX soll Antworten von Claude genutzt haben, um sein eigenes Modell Grok zu trainieren. Und Indien verbietet Behörden, sensible Daten in nicht freigegebene KI-Dienste zu laden. Ein Hinweis vorab: Die ersten beiden Meldungen konnte ich heute nur über Zweitquellen prüfen.
+
+Zuerst die wichtigsten Entwicklungen.
+
+Hohe Priorität: Anthropic stellt Sicherheit vor Modelltempo. Anthropic-Chef Dario Amodei hat gestern auf der Plattform X geschrieben, sein Unternehmen sei von den Angriffen dieser Woche nicht kompromittiert worden. Sicherheit werde im neuen Jahr oberste Priorität. Ein Teil der stärksten Fachleute soll in die Sicherheit wechseln, und eine langsamere Modellentwicklung nehme man dafür in Kauf. Außerdem unterstütze er grundsätzlich Gesetze, die Rechenleistung für KI-Forschung an Sicherheitsnachweise koppeln.
+
+Passend dazu berichtet die Financial Times, dass das FBI zum Diebstahl von Gemini-Code bei Google ermittelt. Das FBI selbst bestätigt das nicht. Ob die Vorfälle zusammenhängen, ist nicht belegt.
+
+Warum ist das wichtig? Bestätigt ist nur die Aussage von Amodei, nicht Art und Umfang der Angriffe. Aber nach Google und Mistral ist Anthropic schon der dritte große Anbieter, der binnen einer Woche Angriffe öffentlich macht. Wenn ein Spitzenanbieter freiwillig Tempo gegen Sicherheit tauscht, könnten neue Modelle im kommenden Jahr langsamer erscheinen. Für dich heißt das: Sicherheitszusagen gehören in jede Anbieterauswahl.
+
+Zum Beobachten: SpaceX soll Claude-Antworten für Grok genutzt haben. Laut einem Bericht der New York Times, gestützt auf aktuelle und frühere Beschäftigte, haben SpaceX-Ingenieure über ein Jahr lang die Antworten von Grok mit denen von Claude verglichen und Claude-Antworten ins Training eingespeist. Im November sei der Zugang gesperrt worden. Elon Musk widerspricht in einem Punkt: Er selbst habe den Zugang beendet, wegen, wie er sagt, verunreinigter Daten. Die Menge sei verschwindend gering gewesen. Anthropic hat sich bisher nicht geäußert.
+
+Das ist unbestätigt, aber brisant, denn beide Firmen sind eng verflochten. Anthropic mietet in großem Stil Rechenleistung bei SpaceX. Die Einordnung: Das sogenannte Destillieren, also ein Modell aus den Antworten eines anderen lernen zu lassen, wird zum zentralen Streitpunkt zwischen Anbietern. Rechne damit, dass Nutzungsbedingungen hier künftig strenger durchgesetzt werden.
+
+Ebenfalls zum Beobachten: Indien zieht eine klare Linie. Das indische Digitalministerium hat gestern dem Parlament schriftlich mitgeteilt: Vertrauliche oder sensible Regierungsinformationen dürfen nicht auf nicht freigegebene externe Plattformen. Wer als Beamter KI nutzt, unterliegt dem Geheimhaltungsgesetz. Erlaubt sind einheimische Modelle aus einem staatlichen Katalog, betrieben auf Regierungsinfrastruktur.
+
+Warum relevant? Nach Südkorea ist das binnen Tagen der zweite große Staat, der Regeln für Daten in KI-Diensten zieht. Das Muster, freigegebene Modelle auf eigener Infrastruktur, liegt auch für öffentliche Auftraggeber in Deutschland nahe. Für Planungsbüros, die mit Behördendaten arbeiten, könnte das neue Anforderungen bedeuten.
+
+Drei frühe Signale. Erstens: Ein offenes Projekt namens trapman baut ein endloses Labyrinth aus Schein-Servern, in dem sich KI-Angriffsagenten verlaufen sollen. Die Abwehr richtet sich also gezielt gegen automatisierte Angreifer. Zweitens: Telegram hat eine Spracherkennung für 75 Sprachen veröffentlicht, die offline auf dem Gerät läuft. Diktat ohne Cloud ist interessant, etwa für Baustellenprotokolle, sofern die Qualität unabhängigen Tests standhält. Drittens: Eine neue Studie zeigt, dass KI-Schutzfilter korrekte Entscheidungen in den letzten Verarbeitungsschritten wieder umkippen, und zwar bei allen zehn getesteten Filtern.
+
+Der Blick auf die nächsten sechs bis vierundzwanzig Monate. Bestätigt ist: Innerhalb einer Woche haben Google, Mistral und Anthropic Angriffe gemeldet, und Staaten wie Indien und Südkorea regeln die Datennutzung in KI-Diensten. Eine plausible Interpretation: Die Branche wechselt vom Wettlauf um Fähigkeiten zum Wettlauf um Absicherung, mit Folgen für das Tempo neuer Modelle. Ebenfalls plausibel: Freigabelisten für KI-Dienste werden in Verwaltung und Unternehmen zur Regel. Spekulation: Rechenleistung könnte künftig nur noch gegen Sicherheitsnachweise zu haben sein. Achte in den nächsten Tagen darauf, ob Anthropic Details zu den Angriffen nennt, wie Anthropic auf den Bericht der New York Times reagiert, und auf das US-Chip-Exportgesetz, das morgen in Kraft tritt.
+
+Weiter mit den großen Plattformen.
+
+Zu Anthropic hast du das Wichtigste schon gehört. Zum Prüftest in Claude Desktop gibt es keine neuen Fakten.
+
+Bei Google wird aus dem Code-Diebstahl offenbar ein Strafverfahren. Ob auch trainierte Modellgewichte betroffen sind, ist weiter offen.
+
+Bei OpenAI geht es ums Geld. Laut dem Branchendienst The Information leiht der Chiphersteller Broadcom dem Cloud-Anbieter Oracle bis zu rund sechzehn Milliarden Dollar, um Chips für OpenAI zu kaufen. Nach den verfehlten Quartalszielen zeigt das, wie stark OpenAIs Ausbau an Krediten von Partnern hängt.
+
+Bei Meta zwei Dinge. AMD zeigt, dass Metas offenes Modell Muse Glimmer eins Punkt fünf mit Bildverständnis lokal auf AMD-Rechnern läuft. Leistungsfähige Modelle für den eigenen Rechner werden damit praxistauglicher. Und KI-Chef Alexandr Wang hat sich für den von der New York Times veröffentlichten Mitschnitt entschuldigt. Er spricht von aus dem Zusammenhang gerissenen Zitaten.
+
+Aus China kommt ein weiteres offenes Modell: China Telecom veröffentlicht Xing vier Punkt eins Flash, laut Berichten trainiert auf Huawei-Chips. Ein Zeichen, dass Spitzenmodelle auch ohne Nvidia entstehen.
+
+Von Microsoft und Perplexity gibt es heute nichts Relevantes.
+
+Jetzt zum Thema KI und Architektur. Von spezialisierten Anbietern gibt es heute keine neuen Produktmeldungen. Indirekt interessant ist aber ein neues Bildmodell von Alibaba namens Qwen Image drei Punkt fünf. Laut Alibaba bleibt ein Bild über mehr als hundert Bearbeitungsschritte pixelgenau gleich. Unabhängige Messungen fehlen noch. Das Problem dahinter kennst du aus der Visualisierung: Wer eine Szene schrittweise anpasst, verliert oft Details. Der Anwendungsfall wäre, eine Perspektive nacheinander mit Material, Licht und Bepflanzung zu variieren, ohne dass sich die Fassade verschiebt. Interessant für Visualisierung und Wettbewerbsteams. Reifegrad: testen, mit Blick auf den Datenschutz bei einem Cloud-Dienst aus China.
+
+Weiter mit Recht und Gesellschaft.
+
+Indien hast du schon gehört. In Südkorea hat die Datenschutzbehörde eine Leitlinie veröffentlicht: Unternehmen bleiben verantwortlich, wenn ein KI-Agent Daten falsch behandelt, auch wenn der Nutzer zugestimmt hatte. Das gilt auch für ausländische Anbieter wie OpenAI und Meta. Das ist das Gegenmodell zu Nutzungsbedingungen, die die Verantwortung auf Nutzer abwälzen, wie zuletzt bei Metas Agent Muse.
+
+In Indien hat außerdem ein hohes Gericht in Delhi laut Berichten ein Urteil aufgehoben, das sich ohne echte Prüfung auf KI gestützt hatte. Die Lehre gilt auch für Gutachten und Planunterlagen: Wer unterschreibt, haftet für den Inhalt.
+
+In den USA hat der zuständige Ausschuss die Anhörung der fünf KI-Chefs am 9. Februar bestätigt. Sie kommen laut Ausschuss freiwillig. Und im Bundesstaat Wyoming gilt ein Cyber-Notstand. Die beiden jüngsten Angriffe auf die Landesverwaltung sollen laut Behörden KI-gestützt gewesen sein.
+
+In der EU hat sich laut Bloomberg ein Mailänder Unternehmen kurz vor Fristende um eine der geplanten KI-Gigafabriken beworben. Zum EU AI Act, zum Datenschutz in Deutschland und zum Urheberrecht gibt es heute keine neuen Beschlüsse.
+
+Zum Schluss die Beobachtung des Tages. Die Meldungen zum Jahresende verbindet eine Frage: Wem gehören Modelle, Daten und Verantwortung? Anbieter verteidigen ihren Code gegen Angreifer und ihre Antworten gegen Konkurrenten. Staaten bestimmen, welche Daten in welche Dienste dürfen. Und Gerichte erinnern daran, dass Menschen für KI-Ergebnisse geradestehen. Daraus zeichnet sich für 2027 ein Jahr ab, in dem Kontrolle und Absicherung wichtiger werden als neue Funktionen. Die strategische Frage für dein Büro: Welche Daten dürfen in welchen KI-Dienst, und ist das schriftlich geregelt?
+
+Alle Quellen und Links findest du in den Shownotes und in der Mail.
+
+Einen guten Tag, einen guten Rutsch und ein gutes neues Jahr.
