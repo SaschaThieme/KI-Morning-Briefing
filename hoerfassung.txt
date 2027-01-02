@@ -1,39 +1,67 @@
-Guten Morgen und ein gutes neues Jahr. Hier ist dein KI Morning Briefing für Freitag, den 1. Januar 2027.
+Guten Morgen. Hier ist dein KI Morning Briefing für Samstag, den 2. Januar 2027.
 
-Der Jahreswechsel bringt wenig Neues aus den Laboren. Dafür gibt es zwei Datenschutz-Fragen zu KI-Apps und neue Regeln in mehreren US-Bundesstaaten. Viele Meldungen ließen sich an diesem Feiertag nur über Zweitquellen prüfen. Ich sage jeweils dazu, was bestätigt ist.
+Ein ruhiger Feiertag bei den Produkten, aber drei Linien verdichten sich. Anthropic gerät weiter unter Druck. OpenAI legt einen Stapel maschinell geschriebener Mathematik vor. Und China stellt sein KI-Gesetz zur Diskussion. Vieles stammt an diesem Wochenende aus Zweitquellen. Ich sage jeweils dazu, was bestätigt ist und was nur berichtet.
 
 Zuerst die drei wichtigsten Entwicklungen.
 
-Hohe Priorität: Anthropic hat Chat-Titel an einen Dienstleister für Betrugsschutz übermittelt. Das Unternehmen hat am späten Silvesterabend eingeräumt, dass Titel von Chats, Projekten und Artefakten an die Firma Sift gingen. Sift erkennt Fake-Accounts und Betrug. Betroffen sind Claude im Web und Claude Desktop, in allen Tarifen, von Juni 2024 bis Dezember 2026. Auch Teile von Claude Code und Claude Duet sind betroffen. In einzelnen Fällen wurde zusätzlich der Standort aus der Mobil-App übermittelt, wenn die Standortfreigabe erteilt war. Vollständige Unterhaltungen gingen laut Anthropic nicht an Sift, und auch die Programmierschnittstelle ist nicht betroffen. Technikchef Rahul Patil hat sich heute entschuldigt. Er kündigt Datenschutz-Grundsätze an, eine Prüfung aller Dienstleister und eine Überprüfung der eigenen Datenerhebung. Wie viele Menschen betroffen sind, sagt Anthropic nicht.
+Hohe Priorität: Anthropic hat ein zweites Tracking-Modul aus seinen Claude-Apps entfernt. Laut Axios heißt es Glistening Summit. Es soll aus Eigenheiten der Grafikkarte einen Fingerabdruck des Geräts erstellt haben, um Automatisierung zu erkennen. Ob dabei Daten übertragen wurden, ist offen. Gleichzeitig laufen in den USA die ersten Sammelklagen. Eine davon stützt sich auf elf Anspruchsgrundlagen. Laut Gizmodo zeigt ein unabhängiges Gutachten außerdem: Der Tracker des Betrugsschutz-Dienstleisters Sift lief auch bei normalen Unternehmenskunden, nicht aber bei Konten von Anthropic-Mitarbeitenden. Die Anthropic-Aktie fiel an Silvester laut Berichten um fünf bis sieben Prozent.
 
-Warum ist das wichtig? Chat-Titel fassen oft den Inhalt zusammen, manchmal zitieren sie den Prompt wörtlich. Da können Projektnamen oder Bauherren drinstehen. Wer Claude mit Kundendaten nutzt, sollte prüfen, ob das ein Datenschutzvorfall nach DSGVO ist. Eine Reaktion europäischer Aufsichtsbehörden gibt es noch nicht.
+Warum ist das wichtig? Aus einem Datenschutz-Fehler wird eine Serie mit rechtlichen Folgen. Weil auch Team- und Enterprise-Konten betroffen waren, ist das für Büros ein Thema der Auftragsverarbeitung. Eine Reaktion europäischer Aufsichtsbehörden gibt es bisher nicht.
 
-Zum Beobachten: In mehreren US-Bundesstaaten gelten seit heute neue KI-Gesetze. In New York müssen große Entwickler von Spitzenmodellen ihre Sicherheitsprotokolle veröffentlichen und kritische Vorfälle binnen zweiundsiebzig Stunden melden. Es drohen Strafen bis drei Millionen Dollar. In Kalifornien müssen große Unternehmen Kunden auf Wunsch binnen fünfzehn Minuten mit einem Menschen verbinden und offenlegen, wenn ein Chatbot antwortet. Und in Minnesota dürfen Krankenversicherer Anträge nicht mehr per KI ablehnen. Seit heute gilt außerdem das US-Gesetz zum Export von KI-Chips. Die Bedeutung: Ohne Bundesgesetz entsteht in den USA ein Flickenteppich, der sich in Teilen dem EU AI Act annähert.
+Zum Beobachten: OpenAI hat an Silvester 55 Manuskripte eines internen Modells veröffentlicht. Eines beansprucht, eine berühmte Vermutung der Physik zu widerlegen: die kosmische Zensur von Roger Penrose. Sie besagt, dass Singularitäten immer hinter einem Ereignishorizont verborgen sind. OpenAI spricht von maschinell geprüften Hauptresultaten. Der eigene Status lautet aber noch ungeprüft. Eine unabhängige Bestätigung durch Fachleute gibt es nicht. Der Physiker John Preskill schrieb, falls es stimmt, gewinne er zusammen mit Kip Thorne eine alte Wette gegen Stephen Hawking.
 
-Ebenfalls zum Beobachten, aber unbestätigt: Das Sicherheitsunternehmen Mooth wirft ChatGPT Desktop für den Mac vor, lokalen Code hochzuladen. Auch nicht eingecheckter Code aus Git-Ordnern gehe an OpenAI, selbst wenn Training und Analyse abgeschaltet sind. In einem Test habe eine einfache Nachricht drei Dateien im Klartext übertragen. Eine Stellungnahme von OpenAI gibt es noch nicht. Der Punkt dahinter: Desktop-Apps mit Zugriff auf lokale Dateien werden zur neuen Schwachstelle. Wer solche Apps im Büro nutzt, sollte wissen, welche Ordner sie lesen dürfen.
+Warum relevant? Maschinen produzieren Forschung schneller, als Menschen sie prüfen können. Der Engpass ist nicht mehr die Rechenleistung, sondern die Prüfung. Das wird auch Gutachten, Normenauslegung und Planprüfung treffen.
 
-Drei kurze Weak Signals. Erstens: Eine Studie zeigt, dass KI-Bewerter überarbeitete Texte bevorzugen, die Menschen ablehnen. Zweitens: Wissensbasen in der Logiksprache Prolog, von Claude geschrieben, schlagen die klassische Dokumentensuche. Drittens: Roboter von Xiaomi arbeiten zwanzig Stunden ohne Eingriff in einer Fabrik.
+Ebenfalls zum Beobachten: China hat den Volltext seines KI-Gesetzes zur öffentlichen Kommentierung freigegeben. Der Entwurf hat 81 Artikel und gilt für alle KI-Systeme, die in China angeboten oder genutzt werden. Anbieter müssen gegen extreme Risiken vorgehen, etwa autonome Cyberangriffe oder Kontrollverlust. Die Höchststrafe liegt bei rund eineinhalb Millionen Dollar. In schweren Fällen können Systeme gestoppt werden. Die Frist für Kommentare endet am 29. Januar.
 
-Und die Perspektive für die nächsten sechs bis vierundzwanzig Monate. Bestätigt ist: Die großen Anbieter bauen ihre Apps tief in Rechner und Arbeitsabläufe ein und erheben dabei mehr Daten, als viele erwarten. Plausibel ist, dass Datenschutz bei Desktop- und Agenten-Apps 2027 zum Verkaufsargument wird und zum Prüfpunkt für Behörden. Spekulativ bleibt, ob Anbieter deshalb lokal laufende Versionen für Unternehmen anbieten. Achte in den nächsten Tagen auf Anthropics angekündigte Datenschutz-Grundsätze und auf eine Antwort von OpenAI.
+Warum relevant? Neben dem EU AI Act entsteht ein zweites umfassendes KI-Gesetz. Wer Modelle oder Dienste aus China nutzt, etwa Bildmodelle, muss sich künftig konkreter fragen, welches Recht gilt.
+
+Dazu drei frühe Signale. Erstens: Eine Prüfung von 15 verbreiteten Benchmarks für KI-Agenten findet je nach Test bei 17 bis 96 Prozent der Aufgaben schwere Bewertungsfehler. Die Zahlen der Anbieter sind also weniger belastbar als gedacht. Zweitens: Meta führt laut Reuters ab Januar monatliche Token-Budgets für seine Mitarbeitenden ein. KI wird zur knappen Ressource. Drittens: Der 3D-Weltendienst Marble von World Labs wird am 8. Januar eingestellt. Frühe 3D-Dienste sind instabil.
+
+Der Blick auf die nächsten sechs bis vierundzwanzig Monate. Bestätigt ist, dass große Anbieter mehr Daten erheben als kommuniziert und dass erste Klagen folgen. Plausibel ist, dass Vertrauen und Datenschutz 2027 zum entscheidenden Kriterium für Unternehmenskunden werden, neben Leistung und Preis. Ebenso plausibel ist, dass maschinell erzeugte Fachtexte die menschliche Prüfung überfordern. Spekulativ bleibt, ob China, die EU und die US-Bundesstaaten zu gemeinsamen Regeln für Spitzenmodelle finden. Worauf du achten solltest: Anthropics angekündigte Datenschutz-Grundsätze, das Ende einer Haltefrist für Anthropic-Aktien am 5. Januar und erste Einschätzungen von Physikern zum OpenAI-Manuskript.
 
 Weiter mit den großen Plattformen.
 
-Bei Anthropic ein praktischer Hinweis: Aktualisiere die Mobil-App, lade offene Browser-Tabs neu und starte Claude Desktop neu. Sift hat laut Anthropic zugesagt, die Daten nicht zum Training zu nutzen und zu löschen.
+Bei Anthropic ist neu, dass laut einer Kundenmail auch Team- und Enterprise-Tarife betroffen waren.
 
-Bei OpenAI laufen im Januar mehrere Fristen ab. Heute endet die Möglichkeit, Projekte aus dem eingestellten LaTeX-Arbeitsbereich Prism über den Support zu sichern. Am sechsten Januar fallen alte Modelle für die Sprachausgabe weg. Am elften Januar streicht OpenAI die schnellen Service-Stufen mit Datenhaltung in der EU für GPT fünf Punkt zwei und fünf Punkt vier. Und am vierzehnten Januar verschwinden GPT vier o und GPT vier Punkt eins aus der Schnittstelle. Wer eigene Werkzeuge darauf betreibt, muss jetzt umstellen.
+Bei OpenAI lohnt der Rückblick. Schon im Oktober hatte das Unternehmen rund 720 Manuskripte veröffentlicht. Nur etwa 42 Prozent waren formal geprüft, drei wurden nach einem Vorzeichenfehler zurückgezogen.
 
-SpaceX hat laut eigenen Angaben Grok fünf in einer Beta gestartet, mit sehr niedrigen Preisen. In unabhängigen Messungen liegt es laut Berichten hinter Claude Opus fünf Punkt sechs. Das erhöht den Preisdruck im oberen Segment.
+Google hat laut einer Ankündigung vom November die API-Preise für Gemini drei Punkt acht und drei Punkt sechs Flash seit dem 1. Januar verdoppelt. Ob das unverändert umgesetzt wurde, ließ sich heute nicht prüfen. Nach den teureren Copilot-Kontingenten bei Microsoft ist das ein weiteres Zeichen: KI-Nutzung wird 2027 teurer.
 
-Microsoft betreibt Copilot nach eigenen Angaben inzwischen auf dem eigenen Chip Maia zweihundert. Gleichzeitig wird ab heute ein Copilot-Kontingent teurer, laut einem Fachblog steigt es von zweihundert auf zweihundertfünfzig Dollar im Monat. Und Microsofts KI-Chef Mustafa Suleyman rechnet laut Reuters für 2027 mit einem ernsten Vorfall, bei dem eine KI außer Kontrolle gerät. Das ist eine Prognose.
+Meta rationiert intern. Laut Reuters und The Information gibt es ab Januar monatliche Token-Budgets in fünf Berufsgruppen, getestet mit über 12.000 Personen. Meta hat das nicht bestätigt.
 
-Alibaba hat außerdem die Modellreihe Qwen Audio vier vorgestellt. Sie erkennt und spricht laut Alibaba über hundertfünfzig Sprachen. Sprachagenten für Telefon und Besprechungen werden damit günstiger.
+Das US-Unternehmen Arcee AI hat zwei offene Basismodelle veröffentlicht, das größere mit 426 Milliarden Parametern. Die Leistungsangaben stammen vom Hersteller. Interessant ist das als offene Alternative für lokal betriebene Lösungen.
 
-Jetzt zum Thema KI und Architektur. In den letzten vierundzwanzig Stunden gab es hier keine neuen Meldungen. Der Blick geht auf die BAU in München vom elften bis fünfzehnten Januar. Graphisoft zeigt dort Archicad dreißig mit einem KI-Assistenten. Er baut eine Wissensdatenbank aus den eigenen Dokumenten des Büros auf, versteht Spracheingabe und lässt sich mit eigenen KI-Diensten verbinden. Dazu kommt ein Visualisierer, dem man sagen kann: Bekleide die Fassade mit vertikaler Lärchenholzschalung. Interessant ist das für Entwurf, Visualisierung und BIM-Management. Reifegrad: beobachten, denn Preise und Verfügbarkeit fehlen noch. Und nach der Anthropic-Meldung lohnt die Frage, welche Daten die angebundenen KI-Dienste eigentlich sehen.
+Und Microsofts KI-Chef Mustafa Suleyman rechnet für 2027 unter anderem mit unkontrollierbaren Agenten-Schwärmen und einer Steuer auf KI-Nutzung. Das sind Prognosen, keine Ankündigungen.
 
-Weiter mit Recht und Gesellschaft. Neben den US-Gesetzen stehen in der EU Fristen an. Ab dem zwölften Januar sind Wechselgebühren von Cloud-Anbietern nach dem Data Act verboten. Ab dem zwanzigsten Januar gilt die Maschinenverordnung auch für Maschinen mit KI-Funktionen. Die Hochrisiko-Pflichten des AI Act, etwa für KI im Recruiting, gelten nach der Verschiebung durch den Digital-Omnibus erst ab Dezember 2027. In Spanien wurde außerdem ein Verdächtiger festgenommen, der die Verkehrsbehörde mit KI-Hilfe angegriffen haben soll. Und ein praktischer Tipp: Mit dem Auskunftsrecht nach DSGVO kannst du bei jedem Anbieter erfragen, was er über dich gespeichert hat.
+Jetzt zum Thema KI und Architektur.
 
-Jetzt die Weak Signals etwas genauer. Das erste: Laut der Studie SlopBench bevorzugen KI-Bewerter überarbeitete Aufsätze fast immer, menschliche Leser nur in acht Prozent der Fälle. Automatische Qualitätsprüfung kann Texte also verschlechtern. Das zweite: Eine Prolog-Wissensbasis lieferte in einem Test deutlich genauere Antworten als die klassische Dokumentensuche, mit nachprüfbarer Begründung. Für Bauordnungen und Normen wäre das wertvoll. Das dritte: Zwei Roboter von Xiaomi falteten in zwanzig Stunden über dreitausend Behälter ohne menschlichen Eingriff. Bei neuen Aufgaben liegt die Erfolgsquote aber erst bei rund der Hälfte.
+In den letzten 24 Stunden gab es keine neuen Meldungen. Zur Vorbereitung auf die BAU in München vom 11. bis 15. Januar: Nemetschek hat kurz vor Weihnachten Premium-Stufen mit dem Namen Max angekündigt, für Archicad, Allplan und Bluebeam. Archicad Max bringt einen Agenten-Assistenten in der Testphase und den KI-Visualisierer. Bluebeam Max soll Pläne automatisch prüfen und Planstände überlagern. Das hilft Projektleitung und Ausführungsplanung, etwa um Abweichungen zwischen zwei Planständen markieren zu lassen. Reifegrad: beobachten, denn Preise und Verfügbarkeit fehlen. Nach den Anthropic-Meldungen lohnt die Frage, welche KI-Dienste hinter solchen Assistenten laufen.
 
-Zum Schluss die Beobachtung des Tages. Die heutigen Meldungen verbindet eine Frage: Was wissen KI-Apps über ihre Nutzer, und wer entscheidet darüber? Anthropic und OpenAI stehen wegen Datenflüssen aus ihren Apps in der Kritik, während US-Bundesstaaten Transparenz und menschliche Entscheidungen vorschreiben. 2027 könnte weniger von neuen Modellen geprägt sein als vom Vertrauen in die Apps, die sie auf unsere Rechner bringen. Die strategische Frage für ein Büro lautet: Welche KI-Dienste dürfen auf welche Projektdaten zugreifen, und wer prüft das regelmäßig?
+Außerdem endet der 3D-Dienst Marble von World Labs am 8. Januar. Dateien bleiben bis Ende Februar abrufbar. Wer ihn für Raumstudien genutzt hat, sollte jetzt exportieren.
 
-Alle Quellen und Links findest du in den Shownotes und in der Mail. Einen guten Tag.
+Weiter mit Recht und Gesellschaft.
+
+Chinas Gesetzentwurf und die Klagen gegen Anthropic hast du schon gehört. Für Europa gilt: Der Weg für Betroffene wäre hier eine Beschwerde nach der DSGVO.
+
+In den USA fordert der designierte Sprecher des Repräsentantenhauses, Hakeem Jeffries, laut Financial Times eine Pause für fortgeschrittene Modelle, bis ihre Sicherheit gewährleistet ist. Er warnt auch vor einer KI-Blase. Ein Gesetz dazu gibt es nicht. Aber die Pause-Debatte erreicht damit die Führung des Kongresses, kurz vor der Anhörung der KI-Chefs am 9. Februar.
+
+In Illinois gilt seit 1. Januar eine Meldepflicht für große Entwickler von Spitzenmodellen. Prüfpflichten folgen ab 2028.
+
+Und ein Datenschutz-Vorfall, der Büros direkt betrifft: Plaud, ein Hersteller von KI-Diktiergeräten, hat bestätigt, dass Unbefugte auf Aufnahmen, Transkripte und Zusammenfassungen eines Teils der Kunden zugreifen konnten. Entdeckt wurde das Mitte Dezember, gemeldet erst an Silvester. Wer Besprechungen mit Bauherren per KI protokolliert, sollte Einwilligung und Speicherort klären.
+
+Jetzt die Weak Signals im Detail.
+
+Erstens, Benchmarks mit Fehlern. Das Prüfwerkzeug Verifier hoch zwei hat über 1.400 Aufgaben aus 15 Benchmarks untersucht. Ranglisten sind unsicherer, als sie wirken. Achte auf eigene Tests mit echten Büroaufgaben statt auf Herstellerzahlen.
+
+Zweitens, KI-Budgets statt Flatrate. Meta rationiert, Google verdoppelt Preise. KI-Kosten werden zur Kalkulationsgröße je Projekt, auch in Fachsoftware mit neuen Premium-Stufen.
+
+Drittens, abgeschnittene Anweisungen. Eine Studie zeigt, dass Programme für lokale Sprachmodelle lange Systemanweisungen ohne Warnung kürzen. Bürointerne Regeln greifen dann stillschweigend nicht. Wer lokal arbeitet, sollte die Kontextlänge prüfen.
+
+Zum Schluss die Beobachtung des Tages.
+
+Die Meldungen verbindet eine Lücke zwischen Tempo und Kontrolle. Anbieter erheben mehr Daten als bekannt, Modelle schreiben mehr Forschung, als geprüft werden kann, und Gesetzgeber von Peking bis Washington versuchen aufzuholen. Prüfbarkeit, also die Nachvollziehbarkeit von Daten, Ergebnissen und Kosten, wird 2027 wichtiger als die reine Leistung eines Modells. Die strategische Frage für dein Büro lautet: Welche KI-Werkzeuge nutzen wir, welche Daten sehen sie, und wer prüft, was sie liefern?
+
+Alle Quellen und Links findest du in den Shownotes und in der Mail.
+
+Einen guten Tag.
